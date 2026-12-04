@@ -51,3 +51,7 @@
 * Netherite Boots --> Netherite Cetare
 * Netherite Helmet --> Netherite Buy'ce
 # GUI etc
+# Entities
+## Passive Mobs
+## Hostile Mobs
+## Other Entities
