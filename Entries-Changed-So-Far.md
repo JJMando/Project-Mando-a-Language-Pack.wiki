@@ -3,7 +3,7 @@
 # Tools
 ## Wood
 * Wooden Sword --> Wooden Kad
-* Wooden Spear --> Wooden Beviin\
+* Wooden Spear --> Wooden Beviin
 * Wooden Shovel --> Wooden Vhekor
 ## Stone
 * Stone Sword --> Stone Kad
