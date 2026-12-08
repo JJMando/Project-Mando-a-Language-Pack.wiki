@@ -55,3 +55,4 @@
 ## Passive Mobs
 ## Hostile Mobs
 ## Other Entities
+&dagger; interpolated from the dictionary through established grammar rules
