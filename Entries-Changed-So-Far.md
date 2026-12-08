@@ -1,22 +1,41 @@
 # Items
+## Food
+* Golden Apple --> Ve'vutla Apple
+* Golden Carrot --> Ve'vutla Carrot
+* Golden Dandelion --> Ve'vutla Dandelion
 # Blocks
+## Building Blocks
+## Colored Blocks
+## Natural Blocks
+* Choruk
+## Functional Blocks
+## Redstone Blocks
 # Tools
 ## Wood
-* Wooden Sword --> Wooden Kad
-* Wooden Spear --> Wooden Beviin
-* Wooden Shovel --> Wooden Vhekor
+* Wooden Axe --> Shaap'yc Axe
+* Wooden Hoe --> Shaap'yc Hoe
+* Wooden Pickaxe --> Shaap'yc Pickaxe
+* Wooden Sword --> Shaap'yc Kad
+* Wooden Spear --> Shaap'yc Beviin
+* Wooden Shovel --> Shaap'yc Vhekor
 ## Stone
-* Stone Sword --> Stone Kad
-* Stone Spear --> Stone Beviin
-* Stone Shovel --> Stone Vhekor
+* Stone Axe --> Chorukyc Axe
+* Stone Hoe --> Chorukyc Hoe
+* Stone Pickaxe --> Chorukyc Pickaxe
+* Stone Sword --> Chorukyc Kad
+* Stone Spear --> Chorukyc Beviin
+* Stone Shovel --> Chorukyc Vhekor
 ## Copper
 * Copper Sword --> Copper Kad
 * Copper Spear --> Copper Beviin
 * Copper Shovel --> Copper Vhekor
 ## Gold
-* Golden Sword --> Golden Kad
-* Golden Spear --> Golden Beviin
-* Golden Shovel --> Golden Vhekor
+* Golden Axe --> Ve'vutla Axe
+* Golden Hoe --> Ve'vutla Hoe
+* Golden Pickaxe --> Ve'vutla Pickaxe
+* Golden Sword --> Ve'vutla Kad
+* Golden Spear --> Ve'vutla Beviin
+* Golden Shovel --> Ve'vutla Vhekor
 ## Iron
 * Iron Sword --> Iron Kad
 * Iron Spear --> Iron Beviin
@@ -39,8 +58,12 @@
 * Copper Boots --> Copper Cetare
 * Copper Helmet --> Copper Buy'ce
 ## Gold
-* Golden Boots --> Golden Cetare
-* Golden Helmet --> Golden Buy'ce
+* Golden Boots --> Ve'vutla Cetare
+* Golden Leggings --> Ve'vutla Leggings
+* Golden Chestplate --> Ve'vutla Chestplate
+* Golden Helmet --> Ve'vutla Buy'ce
+* Golden Horse Armor --> Ve'vutla Horse Armor
+* Golden Nautilus Armor --> Ve'vutla Nautilus Armor
 ## Iron
 * Iron Boots --> Iron Cetare
 * Iron Helmet --> Iron Buy'ce
@@ -50,7 +73,7 @@
 ## Netherite
 * Netherite Boots --> Netherite Cetare
 * Netherite Helmet --> Netherite Buy'ce
-# GUI etc
+# GUI, Advancements, etc
 # Entities
 ## Passive Mobs
 ## Hostile Mobs
