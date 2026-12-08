@@ -1,45 +1,50 @@
 # Items
 ## Food
-* Golden Apple --> Ve'vutla Apple
-* Golden Carrot --> Ve'vutla Carrot
-* Golden Dandelion --> Ve'vutla Dandelion
+* Golden Apple --> Ve'vutla&dagger; Apple
+* Golden Carrot --> Ve'vutla&dagger; Carrot
+* Golden Dandelion --> Ve'vutla&dagger; Dandelion
+* Enchanted Golden Apple --> Enchanted Ve'vutla&dagger; Apple
 # Blocks
 ## Building Blocks
 ## Colored Blocks
 ## Natural Blocks
 * Stone --> Choruk
 ## Functional Blocks
+* Potted Golden Dandelion --> Potted Ve'vutla&dagger; Dandelion
 ## Redstone Blocks
 # Tools
 ## Wood
-* Wooden Axe --> Shaap'yc Axe
-* Wooden Hoe --> Shaap'yc Hoe
-* Wooden Pickaxe --> Shaap'yc Pickaxe
-* Wooden Sword --> Shaap'yc Kad
-* Wooden Spear --> Shaap'yc Beviin
-* Wooden Shovel --> Shaap'yc Vhekor
+* Wooden Axe --> Shaap'yc&dagger; Axe
+* Wooden Hoe --> Shaap'yc&dagger; Hoe
+* Wooden Pickaxe --> Shaap'yc&dagger; Pickaxe
+* Wooden Sword --> Shaap'yc&dagger; Kad
+* Wooden Spear --> Shaap'yc&dagger; Beviin
+* Wooden Shovel --> Shaap'yc&dagger; Vhekor
 ## Stone
-* Stone Axe --> Chorukyc Axe
-* Stone Hoe --> Chorukyc Hoe
-* Stone Pickaxe --> Chorukyc Pickaxe
-* Stone Sword --> Chorukyc Kad
-* Stone Spear --> Chorukyc Beviin
-* Stone Shovel --> Chorukyc Vhekor
+* Stone Axe --> Chorukyc&dagger; Axe
+* Stone Hoe --> Chorukyc&dagger; Hoe
+* Stone Pickaxe --> Chorukyc&dagger; Pickaxe
+* Stone Sword --> Chorukyc&dagger; Kad
+* Stone Spear --> Chorukyc&dagger; Beviin
+* Stone Shovel --> Chorukyc&dagger; Vhekor
 ## Copper
 * Copper Sword --> Copper Kad
 * Copper Spear --> Copper Beviin
 * Copper Shovel --> Copper Vhekor
 ## Gold
-* Golden Axe --> Ve'vutla Axe
-* Golden Hoe --> Ve'vutla Hoe
-* Golden Pickaxe --> Ve'vutla Pickaxe
-* Golden Sword --> Ve'vutla Kad
-* Golden Spear --> Ve'vutla Beviin
-* Golden Shovel --> Ve'vutla Vhekor
+* Golden Axe --> Ve'vutla&dagger; Axe
+* Golden Hoe --> Ve'vutla&dagger; Hoe
+* Golden Pickaxe --> Ve'vutla&dagger; Pickaxe
+* Golden Sword --> Ve'vutla&dagger; Kad
+* Golden Spear --> Ve'vutla&dagger; Beviin
+* Golden Shovel --> Ve'vutla&dagger; Vhekor
 ## Iron
-* Iron Sword --> Iron Kad
-* Iron Spear --> Iron Beviin
-* Iron Shovel --> Iron Vhekor
+* Iron Axe --> Beskar Axe
+* Iron Hoe --> Beskar Hoe
+* Iron Pickaxe --> Beskar Pickaxe
+* Iron Sword --> Beskar Kad
+* Iron Spear --> Beskar Beviin
+* Iron Shovel --> Beskar Vhekor
 ## Diamond
 * Diamond Sword --> Diamond Kad
 * Diamond Spear --> Diamond Beviin
@@ -58,15 +63,17 @@
 * Copper Boots --> Copper Cetare
 * Copper Helmet --> Copper Buy'ce
 ## Gold
-* Golden Boots --> Ve'vutla Cetare
-* Golden Leggings --> Ve'vutla Leggings
-* Golden Chestplate --> Ve'vutla Chestplate
-* Golden Helmet --> Ve'vutla Buy'ce
-* Golden Horse Armor --> Ve'vutla Horse Armor
-* Golden Nautilus Armor --> Ve'vutla Nautilus Armor
+* Golden Boots --> Ve'vutla&dagger; Cetare
+* Golden Leggings --> Ve'vutla&dagger; Leggings
+* Golden Chestplate --> Ve'vutla&dagger; Chestplate
+* Golden Helmet --> Ve'vutla&dagger; Buy'ce
+* Golden Horse Armor --> Ve'vutla&dagger; Horse Armor
+* Golden Nautilus Armor --> Ve'vutla&dagger; Nautilus Armor
 ## Iron
-* Iron Boots --> Iron Cetare
-* Iron Helmet --> Iron Buy'ce
+* Iron Boots --> Beskar Cetare
+* Iron Leggings --> Beskar Leggings
+* Iron Chestplate --> Beskar Chestplate
+* Iron Helmet --> Beskar Buy'ce
 ## Diamond
 * Diamond Boots --> Diamond Cetare
 * Diamond Helmet --> Diamond Buy'ce
@@ -78,5 +85,9 @@
 ## Passive Mobs
 ## Hostile Mobs
 ## Other Entities
+# Subtitles
+* Golden Dandelion halts aging --> Ve'vutla&dagger; Dandelion halts aging
+* Golden Dandelion starts aging --> Ve'vutla&dagger; Dandelion starts aging
+* Iron armor clanks --> Beskar armor clanks
 # Footnotes
 &dagger; interpolated from the dictionary through established grammar rules
