@@ -7,7 +7,7 @@
 ## Building Blocks
 ## Colored Blocks
 ## Natural Blocks
-* Choruk
+* Stone --> Choruk
 ## Functional Blocks
 ## Redstone Blocks
 # Tools
